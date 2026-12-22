@@ -1,1 +1,1 @@
-{"protocol":1,"revision":1797881152473,"installationId":"b281dfc1-abcb-4a5f-9656-f22a1f7cf81a","generatedAt":1797945573409,"expiresAt":1797946473409,"routes":[]}
+{"protocol":1,"revision":1797881152556,"installationId":"b281dfc1-abcb-4a5f-9656-f22a1f7cf81a","generatedAt":1797945635333,"expiresAt":1797946535333,"routes":[{"provider":"tailscale","origin":"https://win-1ad0ip3h5h3.tail2cdc50.ts.net","priority":0}]}
