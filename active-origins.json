@@ -1,1 +1,1 @@
-{"protocol":1,"revision":1797881108707,"installationId":"b281dfc1-abcb-4a5f-9656-f22a1f7cf81a","generatedAt":1797912809332,"expiresAt":1797913709332,"routes":[{"provider":"tailscale","origin":"https://win-1ad0ip3h5h3.tail2cdc50.ts.net","priority":0}]}
+{"protocol":1,"revision":1797881109112,"installationId":"b281dfc1-abcb-4a5f-9656-f22a1f7cf81a","generatedAt":1797913112787,"expiresAt":1797914012787,"routes":[{"provider":"tailscale","origin":"https://win-1ad0ip3h5h3.tail2cdc50.ts.net","priority":0}]}
